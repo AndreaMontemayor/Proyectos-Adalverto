@@ -1,0 +1,86 @@
+<!doctype html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8" />
+    <title>Making your first Phaser 3 Game - Part 3</title>
+    <script src="//cdn.jsdelivr.net/npm/phaser@3.11.0/dist/phaser.js"></script>
+    <style type="text/css">
+        body {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<script type="text/javascript">
+
+    var config = {
+        type: Phaser.AUTO,
+        width: 800,
+        height: 600,
+        scene: {
+            preload: preload,
+            create: create,
+            update: update
+        }
+    };
+
+    var game = new Phaser.Game(config);
+
+    function preload ()
+    {
+        this.load.image('sky', 'assets/sky.png');
+        this.load.image('ground', 'assets/platform.png');
+        this.load.image('star', 'assets/star.png');
+        this.load.image('bomb', 'assets/bomb.png');
+        this.load.spritesheet('dude', 'assets/dude.png', { frameWidth: 32, frameHeight: 48 });
+        this.load.image('sin título', 'assets/sin título.png');
+    }
+
+    function create ()
+    {
+        this.add.image(400, 300, 'sky');
+
+        this.add.image(300, 20, 'sin título');
+            this.add.image(215, 50, 'sin título');
+            this.add.image(375, 50, 'sin título');
+
+
+        this.add.image(150, 100, 'sin título');
+        this.add.image(150, 150, 'sin título');
+        this.add.image(150, 200, 'sin título');
+         this.add.image(300, 100, 'sin título');
+        this.add.image(300, 150, 'sin título');
+        this.add.image(300, 200, 'sin título');
+        this.add.image(450, 100, 'sin título');
+        this.add.image(450, 150, 'sin título');
+        this.add.image(450, 200, 'sin título');
+
+
+            this.add.image(215, 250, 'sin título');
+            this.add.image(315, 300, 'sin título');
+            this.add.image(415, 350, 'sin título');
+
+        this.add.image(150, 400, 'sin título');
+        this.add.image(150, 450, 'sin título');
+        this.add.image(150, 500, 'sin título');
+         this.add.image(300, 400, 'sin título');
+        this.add.image(300, 450, 'sin título');
+        this.add.image(300, 500, 'sin título');
+         this.add.image(450, 400, 'sin título');
+        this.add.image(450, 450, 'sin título');
+        this.add.image(450, 500, 'sin título');
+
+            this.add.image(300, 570, 'sin título');
+            this.add.image(215, 530, 'sin título');
+            this.add.image(375, 530, 'sin título');
+    }
+
+    function update ()
+    {
+    }
+
+</script>
+
+</body>
+</html>
